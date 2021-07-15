@@ -4,4 +4,4 @@ Denne nettsiden er utviklet av undergruppen [Index](https://tihlde.org/om/tihlde
 
 Vi har stadig vekk CTF på siden også der det er muligheter for å få badges, så det er bare å følge med!
 
-> Synes du det høres spennende ut å utvikle nettsiden til TIHLDE? Frontend, backend eller begge deler? Da vil vi i Index veldig gjerne at du søker om å bli med i gruppen vår! Vi utvikler med React (Typescript) for nettsiden og Django (Python) for backend og har veldig lyst til å få inn flere folk så vi kan skape og forbedre enda mer! Søk her: ...
+> Synes du det høres spennende ut å utvikle nettsiden til TIHLDE? Frontend, backend eller begge deler? Da vil vi i Index veldig gjerne at du søker om å bli med i gruppen vår! Vi utvikler med React (Typescript) for nettsiden og Django (Python) for backend og har veldig lyst til å få inn flere folk så vi kan skape og forbedre enda mer! Søknadskjema kommer snart!
