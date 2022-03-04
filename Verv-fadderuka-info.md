@@ -12,6 +12,7 @@ Index er et smidig team på 12 studenter som arbeider ukentlig på linjeforening
 Vi er opptatt av høy fart og læring, "å feile" er ikke negativt hos oss, det øker bare forståelsen vår.
 
 Målet vårt er å lage en god løsning for våre medlemmer og samle informasjon studentene trenger til daglig på ett sted.
+flag{1366875c-a451-4b17-a9db-58602eded235}
 
 > Søk her:
 
