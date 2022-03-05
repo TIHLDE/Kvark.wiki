@@ -1,6 +1,6 @@
 # Bli med som frivillig i TIHLDE
 
-Som frivillig i TIHLDE får du være med på mye gøy og blir kjent med kule folk! Vi har 5  undergrupper og 5 komitéer som jobber for medlemmene våre. Her kan du lese mer om hva hver unergruppe/komite jobber med og hvordan du kan søke om å bli med i en eller flere. flag{1366875c-a451-4b17-a9db-58602eded235
+Som frivillig i TIHLDE får du være med på mye gøy og blir kjent med kule folk! Vi har 5  undergrupper og 5 komitéer som jobber for medlemmene våre. Her kan du lese mer om hva hver unergruppe/komite jobber med og hvordan du kan søke om å bli med i en eller flere. 
 
 ## Undergrupper:
 
