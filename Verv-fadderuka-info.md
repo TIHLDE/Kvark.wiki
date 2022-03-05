@@ -1,6 +1,6 @@
 # Bli med som frivillig i TIHLDE
 
-Som frivillig i TIHLDE får du være med på mye gøy og blir kjent med kule folk! Vi har 5  undergrupper og 5 komitéer som jobber for medlemmene våre. Her kan du lese mer om hva hver unergruppe/komite jobber med og hvordan du kan søke om å bli med i en eller flere.
+Som frivillig i TIHLDE får du være med på mye gøy og blir kjent med kule folk! Vi har 5  undergrupper og 5 komitéer som jobber for medlemmene våre. Her kan du lese mer om hva hver unergruppe/komite jobber med og hvordan du kan søke om å bli med i en eller flere. flag{1366875c-a451-4b17-a9db-58602eded235
 
 ## Undergrupper:
 
@@ -12,7 +12,7 @@ Index er et smidig team på 12 studenter som arbeider ukentlig på linjeforening
 Vi er opptatt av høy fart og læring, "å feile" er ikke negativt hos oss, det øker bare forståelsen vår.
 
 Målet vårt er å lage en god løsning for våre medlemmer og samle informasjon studentene trenger til daglig på ett sted.
-flag{1366875c-a451-4b17-a9db-58602eded235}
+
 
 > Søk her:
 
